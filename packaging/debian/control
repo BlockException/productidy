@@ -1,0 +1,10 @@
+Package: viertelzeit
+Version: 1.0.1
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-3.0, speech-dispatcher, speech-dispatcher-espeak-ng
+Maintainer: Productidy
+Description: leichte Uhr mit viertelstündlichen Sprachansagen
+ Eine native GTK-Uhr für Linux Mint, die alle 15 Minuten die Uhrzeit
+ ansagt, neue Ansagen anzeigt und den Cinnamon-Autostart unterstützt.
